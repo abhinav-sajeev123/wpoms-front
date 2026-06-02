@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useCallback } from 'react';
-
 import { useNavigate, Link } from 'react-router-dom';
 import { LogOut, Menu, ShoppingCart } from 'lucide-react';
 import { toast } from 'sonner';
